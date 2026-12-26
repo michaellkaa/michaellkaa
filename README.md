@@ -56,6 +56,6 @@ Zajímám se také o literaturu, slam poetry, kulturu a komunitní projekty. Bav
 ## kde mě najdeš
 
 - 🌐 [Osobní portfolio](https://michaelka.deware.eu)
-- 💼 [LinkedIn](https://www.linkedin.com/michaelaptackova)
+- 💼 [LinkedIn](www.linkedin.com/in/michaelaptackova)
 - 🐙 [GitHub](https://github.com/michaellkaa)
 - 📍 Česká republika
